@@ -4,4 +4,4 @@ This React will display books, authors and characters from the Ice And Fire seri
 
 This wiki shall contain the UI designs for the app.
 
-Figma UI design.
+[Figma UI design](https://www.figma.com/file/gBwLRU6L04yW8YnF7YbfNP/IceFire?node-id=1%3A2)
