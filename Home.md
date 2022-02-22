@@ -7,6 +7,9 @@ This wiki shall contain the UI designs for the app.
 [Figma UI design](https://www.figma.com/file/gBwLRU6L04yW8YnF7YbfNP/IceFire?node-id=1%3A2)
 
 Components:
+
 App -> BookList (list of books) -> Book (contains title, author & commentsCount)
+
 CharactersList (displayed when title is clicked) -> Character (contains name, age, gender)
+
 CommentsList (displayed when commentsCount is clicked) -> AddComment (contains input field and button) & Comment (ipAddress, date, commentText)
