@@ -9,12 +9,15 @@ This wiki shall contain the UI designs for the app.
 ## Components Design
 
 App Component
+
    -> BookList component (list of books)
 
       -> Book component (contains title, author & commentsCount)
 
          CharactersList component (displayed when title is clicked)
+
             -> Character (contains name, age, gender)
 
          CommentsList component (displayed when commentsCount is clicked)
+
             -> AddComment (contains input field and button) & Comment (ipAddress, date, commentText)
