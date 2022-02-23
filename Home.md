@@ -20,4 +20,4 @@ App Component
 
          - CommentsList component (displayed when commentsCount is clicked)
 
-              -> AddComment (contains input field and button) & Comment (ipAddress, date, commentText)
+              - AddComment (contains input field and button) & Comment (ipAddress, date, commentText)
